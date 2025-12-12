@@ -1,0 +1,250 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="./agency.css" />
+  </head>
+
+  <body>
+
+    <div  class="sticky-top">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">logo</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Destinations</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Tours
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">France</a></li>
+                  <li><a class="dropdown-item" href="#">Italy</a></li>
+                  <li><a class="dropdown-item" href="#">Japan</a></li>
+                  <li><a class="dropdown-item" href="#">Egypt</a></li>
+
+                  <li><a class="dropdown-item" href="#">Saudi Arabia</a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <button type="button" class="btn btn-outline-dark">
+                sign in
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div id="background">
+      <h1>Explore the World with Us</h1>
+    </div>
+
+    <!--hero section//-->
+
+    <section id="destinations" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Popular Destinations</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card">
+              <img src="./image copy 13.png" class="card-img-top" alt="Paris" />
+              <div class="card-body">
+                <h5 class="card-title">Paris</h5>
+                <p class="card-text">
+                  Experience the romance and charm of the City of Light.
+                </p>
+                <a href="#" class="btn btn-outline-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card">
+              <img src="./image copy 10.png" class="card-img-top" alt="Bali" />
+              <div class="card-body">
+                <h5 class="card-title">Bali</h5>
+                <p class="card-text">
+                  Relax on pristine beaches and immerse yourself in Balinese
+                  culture.
+                </p>
+                <a href="#" class="btn btn-outline-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card">
+              <img
+                src="./image copy 11.png"
+                class="card-img-top"
+                alt="New York"
+              />
+              <div class="card-body">
+                <h5 class="card-title">New York</h5>
+                <p class="card-text">
+                  Discover the vibrant energy of the city that never sleeps.
+                </p>
+                <a href="#" class="btn btn-outline-primary">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--tours Section//-->
+
+    <section id="tours" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Our Tours</h2>
+        <div class="accordion" id="toursAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="tourOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+              >
+                European Highlights
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Explore iconic cities across Europe in a 10-day guided tour.
+                <a href="#">View Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="tourTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+              >
+                Asian Adventure
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Discover the wonders of Asia with cultural experiences and
+                breathtaking landscapes. <a href="#">View Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="tourThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+              >
+                American Road Trip
+              </button>
+            </h2>
+            <div
+              id="collapseThree"
+              class="accordion-collapse collapse"
+              data-bs-parent="#toursAccordion"
+            >
+              <div class="accordion-body">
+                Journey across the USA with stops at famous landmarks and hidden
+                gems. <a href="#">View Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Contact Form//-->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="name"
+              placeholder="Your Name"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="name@example.com"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="destination" class="form-label"
+              >Destination of Interest</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="destination"
+              placeholder="e.g., Paris"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
